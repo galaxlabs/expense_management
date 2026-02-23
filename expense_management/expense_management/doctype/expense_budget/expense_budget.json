@@ -1,0 +1,52 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-22 16:56:58.731898",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+"autoname": "format:EB-{YYYY}-{#####}",
+  "fields": [
+    { "fieldname": "company", "label": "Company", "fieldtype": "Link", "options": "Company", "reqd": 1, "in_list_view": 1 },
+    { "fieldname": "period_type", "label": "Period Type", "fieldtype": "Select", "options": "Daily\nMonthly\nQuarterly\nAnnual", "reqd": 1, "default": "Daily", "in_list_view": 1 },
+    { "fieldname": "start_date", "label": "Start Date", "fieldtype": "Date", "reqd": 1 },
+    { "fieldname": "end_date", "label": "End Date", "fieldtype": "Date", "reqd": 1 },
+
+    { "fieldname": "section_break_scope", "label": "Scope (Optional Dimensions)", "fieldtype": "Section Break" },
+    { "fieldname": "cost_center", "label": "Cost Center", "fieldtype": "Link", "options": "Cost Center" },
+    { "fieldname": "branch", "label": "Branch", "fieldtype": "Link", "options": "Branch" },
+    { "fieldname": "department", "label": "Department", "fieldtype": "Link", "options": "Department" },
+    { "fieldname": "project", "label": "Project", "fieldtype": "Link", "options": "Project" },
+
+    { "fieldname": "section_break_lines", "label": "Budget Lines", "fieldtype": "Section Break" },
+    { "fieldname": "lines", "label": "Lines", "fieldtype": "Table", "options": "Expense Budget Line", "reqd": 1 },
+
+    { "fieldname": "is_active", "label": "Is Active", "fieldtype": "Check", "default": 1 }
+  ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-22 16:56:58.731898",
+ "modified_by": "Administrator",
+ "module": "Expense Management",
+ "name": "Expense Budget",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

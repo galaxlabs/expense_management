@@ -1,0 +1,40 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-22 16:51:13.979550",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+"fields": [
+    { "fieldname": "expense_category", "label": "Expense Category", "fieldtype": "Link", "options": "Expense Category", "reqd": 1, "in_list_view": 1 },
+    { "fieldname": "description", "label": "Description", "fieldtype": "Data", "in_list_view": 1 },
+    { "fieldname": "amount", "label": "Amount", "fieldtype": "Currency", "reqd": 1, "in_list_view": 1 },
+
+    { "fieldname": "expense_account", "label": "Expense Account (Auto)", "fieldtype": "Link", "options": "Account", "read_only": 1 },
+    { "fieldname": "cost_center", "label": "Cost Center", "fieldtype": "Link", "options": "Cost Center" },
+    { "fieldname": "branch", "label": "Branch", "fieldtype": "Link", "options": "Branch" },
+    { "fieldname": "department", "label": "Department", "fieldtype": "Link", "options": "Department" },
+    { "fieldname": "project", "label": "Project", "fieldtype": "Link", "options": "Project" },
+
+    { "fieldname": "supplier", "label": "Supplier (Optional)", "fieldtype": "Link", "options": "Supplier" },
+    { "fieldname": "employee", "label": "Employee (Optional)", "fieldtype": "Link", "options": "Employee" },
+
+    { "fieldname": "attachment", "label": "Attachment", "fieldtype": "Attach" },
+    { "fieldname": "notes", "label": "Notes", "fieldtype": "Small Text" }
+  ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-22 16:51:13.979550",
+ "modified_by": "Administrator",
+ "module": "Expense Management",
+ "name": "Daily Expense Line",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

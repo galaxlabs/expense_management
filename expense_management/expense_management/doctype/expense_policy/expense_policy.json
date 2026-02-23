@@ -1,0 +1,118 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:company",
+ "creation": "2026-02-22 16:55:58.446254",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "section_break_budget",
+  "enforcement_mode",
+  "override_roles",
+  "section_break_rules",
+  "require_attachment_over",
+  "single_funding_account_per_voucher",
+  "allow_supplier_on_daily_voucher",
+  "section_break_posting",
+  "default_post_on_submit",
+  "journal_entry_voucher_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "section_break_budget",
+   "fieldtype": "Section Break",
+   "label": "Budget Control"
+  },
+  {
+   "default": "Warn + Override",
+   "fieldname": "enforcement_mode",
+   "fieldtype": "Select",
+   "label": "Enforcement Mode",
+   "options": "Warn + Override\nHard Stop\nNo Budget Check",
+   "reqd": 1
+  },
+  {
+   "fieldname": "override_roles",
+   "fieldtype": "Table",
+   "label": "Override Roles",
+   "options": "Expense Policy Role"
+  },
+  {
+   "fieldname": "section_break_rules",
+   "fieldtype": "Section Break",
+   "label": "Rules"
+  },
+  {
+   "default": "0",
+   "fieldname": "require_attachment_over",
+   "fieldtype": "Currency",
+   "label": "Require Attachment Over Amount"
+  },
+  {
+   "default": "1",
+   "fieldname": "single_funding_account_per_voucher",
+   "fieldtype": "Check",
+   "label": "Single Funding Account Per Voucher"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_supplier_on_daily_voucher",
+   "fieldtype": "Check",
+   "label": "Allow Supplier Field in Daily Voucher Lines"
+  },
+  {
+   "fieldname": "section_break_posting",
+   "fieldtype": "Section Break",
+   "label": "Posting"
+  },
+  {
+   "default": "1",
+   "fieldname": "default_post_on_submit",
+   "fieldtype": "Check",
+   "label": "Default Auto Post on Submit"
+  },
+  {
+   "fieldname": "journal_entry_voucher_type",
+   "fieldtype": "Data",
+   "label": "JE Voucher Type"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-23 15:01:41.729380",
+ "modified_by": "Administrator",
+ "module": "Expense Management",
+ "name": "Expense Policy",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
